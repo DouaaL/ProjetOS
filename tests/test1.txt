@@ -1,0 +1,5 @@
+# Test 1 - 3 processus simples
+# Format: NOM  ARRIVEE  CPU1  IO1  CPU2  IO2 ...
+P1  0   5  10   3
+P2  2   4   6   4
+P3  4   7   3   5   1
