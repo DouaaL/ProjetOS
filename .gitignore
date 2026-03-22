@@ -1,0 +1,10 @@
+obj/
+*.o
+simulateur 
+
+*.csv
+*~
+.DS_Store
+
+doc/html/
+doc/latex/
